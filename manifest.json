@@ -1,0 +1,8 @@
+{
+  "name": "CABS Global",
+  "short_name": "CABS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06090f",
+  "theme_color": "#06090f"
+}
